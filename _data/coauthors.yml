@@ -1,0 +1,14 @@
+# entries here highlight and link co-author names that appear in _bibliography/papers.bib
+# keys must be lower-cased last names with no accents
+
+"cohen":
+  - firstname: ["Edward", "E.", "E. A. K.", "Edward A. K."]
+    url: https://www.imperial.ac.uk/people/e.cohen
+
+"bodenham":
+  - firstname: ["Dean", "D.", "D. A.", "Dean A."]
+    url: https://www.imperial.ac.uk/people/dean.bodenham
+
+"adams":
+  - firstname: ["Niall", "N.", "N. M.", "Niall M."]
+    url: https://www.imperial.ac.uk/people/n.adams

@@ -1,22 +1,26 @@
 ---
 # Only the main Sass file needs front matter (the dashes are enough)
 ---
+@charset "utf-8";
 
-@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
-@import "minimal-mistakes";
+// Dimensions
+$max-content-width: {{ site.max_width }};
 
-html {
-  font-size: 14px; // was 16px
-
-  @include breakpoint($medium) {
-    font-size: 16px; // was 18px
-  }
-
-  @include breakpoint($large) {
-    font-size: 18px; // was 20px
-  }
-
-  @include breakpoint($x-large) {
-    font-size: 20px; // was 22px
-  }
-}
+@import
+  "variables",
+  "themes",
+  "layout",
+  "base",
+  "distill",
+  "cv",
+  "tabs",
+  "teachings",
+  "typograms",
+  "font-awesome/fontawesome",
+  "font-awesome/brands",
+  "font-awesome/solid",
+  "font-awesome/regular",
+  "tabler-icons/tabler-icons.scss",
+  "tabler-icons/tabler-icons-filled.scss",
+  "tabler-icons/tabler-icons-outline.scss"
+;
